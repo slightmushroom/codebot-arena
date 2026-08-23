@@ -1,0 +1,8 @@
+// Sample bot program for CodeBot Arena.
+// One instruction per line. Lines starting with // are ignored.
+move forward
+move forward
+turn right
+collect item
+move forward
+wait
